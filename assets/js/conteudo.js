@@ -31,6 +31,19 @@ window.CONTEUDO = {
             { id: 'ev_cbj2026_teaser', titulo: 'CBJ 2026 · Teaser', sub: 'Florescer & Frutificar', youtube: 'https://youtu.be/NpttLxg64Os' },
             { id: 'ev_diaconal', titulo: 'Diaconal 2026', sub: 'Aftermovie' },
             { id: 'ev_elah', titulo: 'Curso Elah', sub: 'Aftermovie · 2026' },
+            {
+              id: 'bhp',
+              projeto: true,
+              arquivo: 'ev_bhp_resumao',
+              titulo: 'Curso BHP',
+              sub: 'Febracis · Aftermovie · 2025',
+              texto: 'Edição dos vídeos do curso BHP Gestão de Negócios, da Febracis, turma de junho de 2025: o resumão da turma e o resumo de cada dia.',
+              itens: [
+                { id: 'ev_bhp_resumao', titulo: 'Resumão da turma', sub: 'Aftermovie · junho 2025' },
+                { id: 'ev_bhp_dia1', titulo: 'Dia 1', sub: 'Resumo do dia' },
+                { id: 'ev_bhp_dia2', titulo: 'Dia 2', sub: 'Resumo do dia' },
+              ],
+            },
             { id: 'ev_cbj2023', titulo: 'CBJ 2023 · Entrega', sub: 'Missão com Jovens', youtube: 'https://youtu.be/PCoIIxWMP6o' },
             // títulos abaixo: A CONFIRMAR com o Alan (nomes dados pelo que aparece no vídeo)
             { id: 'ev_congresso', titulo: 'Congresso', sub: 'Aftermovie' },
