@@ -27,10 +27,6 @@ window.CONTEUDO = {
           nome: 'Aftermovies e coberturas',
           formato: 'h',
           itens: [
-            { id: 'ev_cbj2026', titulo: 'CBJ 2026 · Aftermovie', sub: 'Missão com Jovens', youtube: 'https://youtu.be/0wdpTIqO7Hs' },
-            { id: 'ev_cbj2026_teaser', titulo: 'CBJ 2026 · Teaser', sub: 'Florescer & Frutificar', youtube: 'https://youtu.be/NpttLxg64Os' },
-            { id: 'ev_diaconal', titulo: 'Diaconal 2026', sub: 'Aftermovie' },
-            { id: 'ev_elah', titulo: 'Curso Elah', sub: 'Aftermovie · 2026' },
             {
               id: 'bhp',
               projeto: true,
@@ -44,6 +40,10 @@ window.CONTEUDO = {
                 { id: 'ev_bhp_dia2', titulo: 'Dia 2', sub: 'Resumo do dia' },
               ],
             },
+            { id: 'ev_cbj2026', titulo: 'CBJ 2026 · Aftermovie', sub: 'Missão com Jovens', youtube: 'https://youtu.be/0wdpTIqO7Hs' },
+            { id: 'ev_cbj2026_teaser', titulo: 'CBJ 2026 · Teaser', sub: 'Florescer & Frutificar', youtube: 'https://youtu.be/NpttLxg64Os' },
+            { id: 'ev_diaconal', titulo: 'Diaconal 2026', sub: 'Aftermovie' },
+            { id: 'ev_elah', titulo: 'Curso Elah', sub: 'Aftermovie · 2026' },
             { id: 'ev_cbj2023', titulo: 'CBJ 2023 · Entrega', sub: 'Missão com Jovens', youtube: 'https://youtu.be/PCoIIxWMP6o' },
             // títulos abaixo: A CONFIRMAR com o Alan (nomes dados pelo que aparece no vídeo)
             { id: 'ev_congresso', titulo: 'Congresso', sub: 'Aftermovie' },
