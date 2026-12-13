@@ -94,7 +94,7 @@ window.CONTEUDO = {
           nome: 'Reels e anúncios animados',
           formato: 'v',
           itens: [
-            { id: 'mo_s18', titulo: 'Dicas de finanças', sub: 'Corte com motion editorial e legenda animada' },
+            { id: 'mo_s18', titulo: 'Dicas de finanças', sub: 'Corte com motion editorial e legenda animada', nota: '(Trabalho remoto para agência)' },
             // projeto: o card abre uma página com vários vídeos (link direto: #motion-e-ia/zsales)
             {
               id: 'zsales',
