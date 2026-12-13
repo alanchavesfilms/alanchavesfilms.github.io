@@ -171,7 +171,6 @@ window.CONTEUDO = {
             { id: 'rs_coracoes', titulo: 'Corações convertidos', sub: 'Pregação' },
             { id: 'rs_thesend', titulo: 'The Send Brasil 2026', sub: 'Pregação' },
             { id: 'rs_santo', titulo: 'Santo', sub: 'Pregação' },
-            { id: 'rs_quatro', titulo: 'Quatro paredes', sub: 'Pregação' },
           ],
         },
       ],
