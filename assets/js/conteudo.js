@@ -120,20 +120,25 @@ window.CONTEUDO = {
     {
       id: 'redes-sociais',
       titulo: 'Redes sociais',
-      sub: 'Reels de pregação, marca pessoal e anúncios',
+      sub: 'Marcas, palestras, anúncios e pregações',
       capa: 'assets/media/categorias/redes.mp4',
       poster: 'assets/media/categorias/redes.jpg',
-      texto: 'Reels de pregação, de marca pessoal e de anúncio, editados no formato de cada rede.',
+      texto: 'Reels de marca e especialista, de palestra, de anúncio e de pregação, editados no formato de cada rede.',
       grupos: [
         {
-          nome: 'Pregações',
+          // títulos deste grupo: A CONFIRMAR com o Alan
+          nome: 'Marcas e especialistas',
           formato: 'v',
           itens: [
-            { id: 'rs_coracoes', titulo: 'Corações convertidos', sub: 'Pregação' },
-            { id: 'rs_thesend', titulo: 'The Send Brasil 2026', sub: 'Pregação' },
-            { id: 'rs_santo', titulo: 'Santo', sub: 'Pregação' },
-            { id: 'rs_identidade', titulo: 'Identidade', sub: 'Pregação' },
-            { id: 'rs_quatro', titulo: 'Quatro paredes', sub: 'Pregação' },
+            // ordem dos 4 primeiros definida pelo Alan em 19/11
+            { id: 'rs_aluguel', titulo: 'Aluguel ou financiamento?', sub: 'Conteúdo para especialista' },
+            { id: 'rs_logistica', titulo: 'Logística do evento · COP30', sub: 'Vídeo para redes' },
+            { id: 'rs_carro', titulo: 'Carro', sub: 'Vídeo para redes' },
+            { id: 'rs_clinica', titulo: 'Clínica', sub: 'Conteúdo para especialista' },
+            { id: 'rs_elias', titulo: 'Dr. Elias Quaresma', sub: 'Clínica' },
+            { id: 'rs_escola', titulo: 'Escola de música', sub: 'Institucional' },
+            { id: 'rs_acervo', titulo: 'Acervo de áudio', sub: 'Institucional' },
+            { id: 'rs_show', titulo: 'Show', sub: 'Cobertura' },
           ],
         },
         {
@@ -160,21 +165,13 @@ window.CONTEUDO = {
           ],
         },
         {
-          // títulos deste grupo: A CONFIRMAR com o Alan
-          nome: 'Marcas e especialistas',
+          nome: 'Pregações',
           formato: 'v',
           itens: [
-            // ordem dos 4 primeiros definida pelo Alan em 19/11
-            { id: 'rs_aluguel', titulo: 'Aluguel ou financiamento?', sub: 'Conteúdo para especialista' },
-            { id: 'rs_logistica', titulo: 'Logística do evento · COP30', sub: 'Vídeo para redes' },
-            { id: 'rs_carro', titulo: 'Carro', sub: 'Vídeo para redes' },
-            { id: 'rs_clinica', titulo: 'Clínica', sub: 'Conteúdo para especialista' },
-            { id: 'rs_tvcultura', titulo: 'Sem Censura', sub: 'TV Cultura do Pará' },
-            { id: 'rs_elias', titulo: 'Dr. Elias Quaresma', sub: 'Clínica' },
-            { id: 'rs_escola', titulo: 'Escola de música', sub: 'Institucional' },
-            { id: 'rs_acervo', titulo: 'Acervo de áudio', sub: 'Institucional' },
-            { id: 'rs_essencia', titulo: 'Essência', sub: 'Louvor' },
-            { id: 'rs_show', titulo: 'Show', sub: 'Cobertura' },
+            { id: 'rs_coracoes', titulo: 'Corações convertidos', sub: 'Pregação' },
+            { id: 'rs_thesend', titulo: 'The Send Brasil 2026', sub: 'Pregação' },
+            { id: 'rs_santo', titulo: 'Santo', sub: 'Pregação' },
+            { id: 'rs_quatro', titulo: 'Quatro paredes', sub: 'Pregação' },
           ],
         },
       ],
