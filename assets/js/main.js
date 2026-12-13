@@ -175,7 +175,7 @@
   modal.addEventListener('close', () => { palco.innerHTML = ''; });
   modal.addEventListener('click', (e) => { if (e.target === modal) fecharModal(); });
   $('[data-modal-close]').addEventListener('click', fecharModal);
-  const abrirItem = (it) => abrirModal({ titulo: `${it.titulo} — ${it.sub}`, video: it.video, link: it.youtube, vertical: it.formato === 'v' && !it.youtube });
+  const abrirItem = (it) => abrirModal({ titulo: `${it.titulo} — ${it.sub}${it.nota ? ` ${it.nota}` : ''}`, video: it.video, link: it.youtube, vertical: it.formato === 'v' && !it.youtube });
   $$('[data-open-item]').forEach((b) => b.addEventListener('click', () => {
     const it = todosItens.find((x) => x.id === b.dataset.openItem);
     if (it) abrirItem(it);
@@ -221,6 +221,7 @@
               </span>
               <span class="wk__title">${esc(it.titulo)}</span>
               <span class="wk__sub">${esc(it.sub)}</span>
+              ${it.nota ? `<span class="wk__sub wk__nota">${esc(it.nota)}</span>` : ''}
             </button>`;
     }
     return `
@@ -232,6 +233,7 @@
               </span>
               <span class="wk__title">${esc(it.titulo)}</span>
               <span class="wk__sub">${esc(it.sub)}</span>
+              ${it.nota ? `<span class="wk__sub wk__nota">${esc(it.nota)}</span>` : ''}
             </button>`;
   };
 

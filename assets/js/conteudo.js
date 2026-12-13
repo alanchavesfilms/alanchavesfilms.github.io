@@ -6,6 +6,7 @@
 //   arquivo   (opcional) usa o vídeo de outro id, para o mesmo vídeo aparecer em dois lugares
 //   titulo    nome que aparece
 //   sub       linha de baixo (cliente, tipo, ano)
+//   nota      (opcional) mais uma linha embaixo, ex.: '(Trabalho remoto para agência)' nos vídeos de clientes da RCS
 //   formato   'h' (horizontal) ou 'v' (vertical)
 //   youtube   (opcional) link do YouTube: abre o vídeo de lá em vez do arquivo
 //   aPartirDe (opcional) 'AAAA-MM-DD': só aparece a partir dessa data (para ver tudo antes: abrir o site com ?previa)
@@ -130,7 +131,13 @@ window.CONTEUDO = {
           nome: 'Marcas e especialistas',
           formato: 'v',
           itens: [
-            // ordem dos 4 primeiros definida pelo Alan em 19/11
+            // 5 primeiros: pedido do Alan em 13/12 (Miguel = S13/S16, OnPod = S18/S7)
+            { id: 'rs_perfeccionista', titulo: 'Editor perfeccionista?', sub: 'Reel com motion' },
+            { id: 'rs_s13_erros', titulo: 'Erros financeiros', sub: 'Especialista em finanças · em espanhol', nota: '(Trabalho remoto para agência)' },
+            { id: 'rs_s16_casa', titulo: 'Casa no Canadá', sub: 'Especialista em finanças · em espanhol', nota: '(Trabalho remoto para agência)' },
+            { id: 'rs_s18_autor', titulo: 'Se eu fosse um autor', sub: 'Produtora de podcast · em inglês', nota: '(Trabalho remoto para agência)' },
+            { id: 'rs_s7_consistente', titulo: 'Não grave todo dia', sub: 'Produtora de podcast · em inglês', nota: '(Trabalho remoto para agência)' },
+            // depois, a ordem definida pelo Alan em 19/11
             { id: 'rs_aluguel', titulo: 'Aluguel ou financiamento?', sub: 'Conteúdo para especialista' },
             { id: 'rs_logistica', titulo: 'Logística do evento · COP30', sub: 'Vídeo para redes' },
             { id: 'rs_carro', titulo: 'Carro', sub: 'Vídeo para redes' },
